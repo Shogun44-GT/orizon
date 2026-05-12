@@ -178,6 +178,31 @@ ACCESS_TOKEN_EXPIRE_MINUTES=30
 
 ---
 
+## 🔌 Innovation clé — Widget embarquable
+
+La vraie valeur d'Orizon ne se limite pas à l'application web : c'est un **widget embarquable en une seule ligne** que n'importe quelle université, école ou plateforme e-learning peut intégrer sur son site existant.
+
+Le chatbot apparaît automatiquement comme une **bulle flottante**, lit le contexte du site, s'adapte au catalogue de formations de l'établissement, adopte leurs couleurs et leur nom de bot, et guide les visiteurs avec les scores écologique et souverain.
+
+### Intégration en 1 ligne
+
+```html
+<script
+  src="https://cdn.orizon.ai/widget.js"
+  data-key="ok_live_eu_demo_a8f2d9c1e4b7"
+  data-color="#52B788"
+  data-name="Assistant Formation"
+  data-welcome="Bonjour, je vous aide à choisir votre formation !"
+  async>
+</script>
+```
+
+### Modèle SaaS
+
+Chaque établissement dispose d'une **clé API unique** (`data-key`). Depuis un dashboard admin dédié, il configure son widget (couleurs, message d'accueil, catalogue lié) et consulte les statistiques d'usage en temps réel — sans aucune installation côté serveur.
+
+---
+
 ## 📊 Dataset
 
 Le projet inclut **40 formations réelles** pré-remplies automatiquement au démarrage, issues de :
@@ -192,6 +217,20 @@ OpenClassrooms, Coursera, Udemy, DataCamp, LinkedIn Learning, ANSSI, CNIL, Franc
 - Variables sensibles en **variables d'environnement** (jamais dans le code)
 - Application **HTTPS-ready** via Nginx
 - Données conformes **RGPD** (hébergement Europe)
+
+---
+
+## 📈 Avancement
+
+Le projet est actuellement **à ~70 % du travail final**. Les fonctionnalités core (auth, chatbot IA, scoring, dashboard, seed de 40 formations) sont opérationnelles. Les prochaines étapes portent sur le widget embarquable, le dashboard admin SaaS et les tests end-to-end.
+
+---
+
+## 🏃 Méthode de travail
+
+- **Agilité Scrum** — 4 sprints de 2 semaines
+- **Suivi** — GitHub Projects (issues, milestones, kanban)
+- **Versioning** — GitHub avec branches par feature et pull requests reviewées
 
 ---
 
